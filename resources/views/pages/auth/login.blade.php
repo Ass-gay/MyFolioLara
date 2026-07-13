@@ -13,7 +13,7 @@
 
 	<!-- begin #page-container -->
 	<div id="page-container" class="fade">
-        
+
 
 		<!-- ================== SECTION FORM ================== -->
         @include("sections.auth.form")

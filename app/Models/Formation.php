@@ -19,7 +19,7 @@ class Formation extends Model
 
     /* Les attributs qui doivent être convertis en types natifs */
     protected $casts = [
-        'etat' => 'string',
+        
         'created_at' => 'datetime',
         'updated_at' => 'datetime',
     ];
